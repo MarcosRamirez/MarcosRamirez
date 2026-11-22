@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Coloca el monitor a la altura de los ojos y salva el cuello](https://blog.marcosramirez.info/altura-monitor-postura-cuello/)
 - [Merge sort y quick sort: ordenar de verdad en O&lpar;n log n&rpar;](https://blog.marcosramirez.info/merge-sort-y-quick-sort/)
 - [Programa electoral de Compromís para el 29N: qué propone](https://blog.marcosramirez.info/programa-electoral-compromis-29n/)
 - [Programa electoral de SALF para el 29N: qué propone y su coste](https://blog.marcosramirez.info/programa-electoral-salf-29n/)
 - [Ordenamiento sencillo: bubble, selection e insertion sort](https://blog.marcosramirez.info/ordenamiento-burbuja-seleccion-insercion/)
-- [Programa electoral de Podemos en el 29N: qué propone Montero](https://blog.marcosramirez.info/programa-electoral-podemos-29n/)
 <!-- BLOGPOSTS:END -->
 
 ---
