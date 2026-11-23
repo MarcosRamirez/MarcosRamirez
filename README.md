@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Finanzas, cocina y tareas: lo que el instituto no enseña](https://blog.marcosramirez.info/instituto-finanzas-cocina-vida-real/)
+- [Atraco, robo en casa y okupación: tu riesgo real según la zona](https://blog.marcosramirez.info/probabilidad-real-atraco-robo-okupacion/)
+- [📰 Noticias y otras cosas interesantes &lpar;22 nov 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-11-22/)
 - [Coloca el monitor a la altura de los ojos y salva el cuello](https://blog.marcosramirez.info/altura-monitor-postura-cuello/)
 - [Merge sort y quick sort: ordenar de verdad en O&lpar;n log n&rpar;](https://blog.marcosramirez.info/merge-sort-y-quick-sort/)
-- [Programa electoral de Compromís para el 29N: qué propone](https://blog.marcosramirez.info/programa-electoral-compromis-29n/)
-- [Programa electoral de SALF para el 29N: qué propone y su coste](https://blog.marcosramirez.info/programa-electoral-salf-29n/)
-- [Ordenamiento sencillo: bubble, selection e insertion sort](https://blog.marcosramirez.info/ordenamiento-burbuja-seleccion-insercion/)
 <!-- BLOGPOSTS:END -->
 
 ---
