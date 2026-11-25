@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Programa electoral de Adelante Andalucía para el 29N y su coste](https://blog.marcosramirez.info/programa-electoral-adelante-andalucia-29n/)
 - [Programa electoral de la UPC para el 29N: qué propone y su coste](https://blog.marcosramirez.info/programa-electoral-upc-29n/)
 - [Counting, radix y bucket sort: ordenar en tiempo lineal](https://blog.marcosramirez.info/ordenacion-counting-radix-bucket/)
 - [Programa electoral de Democracia21 para el 29N: qué propone](https://blog.marcosramirez.info/programa-electoral-democracia21-29n/)
 - [Finanzas, cocina y tareas: lo que el instituto no enseña](https://blog.marcosramirez.info/instituto-finanzas-cocina-vida-real/)
-- [Atraco, robo en casa y okupación: tu riesgo real según la zona](https://blog.marcosramirez.info/probabilidad-real-atraco-robo-okupacion/)
 <!-- BLOGPOSTS:END -->
 
 ---
