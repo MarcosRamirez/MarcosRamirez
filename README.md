@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Cómo dejar de recibir spam de una vez: email, SMS y llamadas](https://blog.marcosramirez.info/dejar-de-recibir-spam/)
+- [Pilas, colas y listas enlazadas: las estructuras lineales](https://blog.marcosramirez.info/pilas-colas-y-listas-enlazadas/)
 - [Programa electoral de Adelante Andalucía para el 29N y su coste](https://blog.marcosramirez.info/programa-electoral-adelante-andalucia-29n/)
 - [Programa electoral de la UPC para el 29N: qué propone y su coste](https://blog.marcosramirez.info/programa-electoral-upc-29n/)
 - [Counting, radix y bucket sort: ordenar en tiempo lineal](https://blog.marcosramirez.info/ordenacion-counting-radix-bucket/)
-- [Programa electoral de Democracia21 para el 29N: qué propone](https://blog.marcosramirez.info/programa-electoral-democracia21-29n/)
-- [Finanzas, cocina y tareas: lo que el instituto no enseña](https://blog.marcosramirez.info/instituto-finanzas-cocina-vida-real/)
 <!-- BLOGPOSTS:END -->
 
 ---
