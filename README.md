@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Las tablas hash: hashing, colisiones y búsqueda en O&lpar;1&rpar;](https://blog.marcosramirez.info/tablas-hash-y-colisiones/)
 - [Cómo dejar de recibir spam de una vez: email, SMS y llamadas](https://blog.marcosramirez.info/dejar-de-recibir-spam/)
 - [Pilas, colas y listas enlazadas: las estructuras lineales](https://blog.marcosramirez.info/pilas-colas-y-listas-enlazadas/)
 - [Programa electoral de Adelante Andalucía para el 29N y su coste](https://blog.marcosramirez.info/programa-electoral-adelante-andalucia-29n/)
 - [Programa electoral de la UPC para el 29N: qué propone y su coste](https://blog.marcosramirez.info/programa-electoral-upc-29n/)
-- [Counting, radix y bucket sort: ordenar en tiempo lineal](https://blog.marcosramirez.info/ordenacion-counting-radix-bucket/)
 <!-- BLOGPOSTS:END -->
 
 ---
