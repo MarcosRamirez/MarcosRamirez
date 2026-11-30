@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Requisitos para adoptar en España frente al hijo biológico](https://blog.marcosramirez.info/adopcion-vs-hijo-biologico/)
+- [Consejos de seguridad personal virales: cuáles sirven de verdad](https://blog.marcosramirez.info/consejos-seguridad-personal-virales/)
+- [📰 Noticias y otras cosas interesantes &lpar;29 nov 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-11-29/)
 - [Teclado y ratón: posición, layout y opciones ergonómicas](https://blog.marcosramirez.info/teclado-raton-ergonomicos/)
 - [Las tablas hash: hashing, colisiones y búsqueda en O&lpar;1&rpar;](https://blog.marcosramirez.info/tablas-hash-y-colisiones/)
-- [Cómo dejar de recibir spam de una vez: email, SMS y llamadas](https://blog.marcosramirez.info/dejar-de-recibir-spam/)
-- [Pilas, colas y listas enlazadas: las estructuras lineales](https://blog.marcosramirez.info/pilas-colas-y-listas-enlazadas/)
-- [Programa electoral de Adelante Andalucía para el 29N y su coste](https://blog.marcosramirez.info/programa-electoral-adelante-andalucia-29n/)
 <!-- BLOGPOSTS:END -->
 
 ---
