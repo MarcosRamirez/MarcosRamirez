@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Recursión y árboles binarios de búsqueda &lpar;BST&rpar; explicados](https://blog.marcosramirez.info/recursion-y-arboles-bst/)
+- [Los bloqueos de LaLiga esta semana &lpar;23-29 noviembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-11-23/)
 - [Tu dinero en el banco ya no es tuyo: el banco solo te lo debe](https://blog.marcosramirez.info/deposito-bancario-dinero-propiedad-banco/)
 - [Heaps y colas de prioridad: el motor de Dijkstra y de A*](https://blog.marcosramirez.info/heaps-colas-de-prioridad/)
 - [Requisitos para adoptar en España frente al hijo biológico](https://blog.marcosramirez.info/adopcion-vs-hijo-biologico/)
-- [Consejos de seguridad personal virales: cuáles sirven de verdad](https://blog.marcosramirez.info/consejos-seguridad-personal-virales/)
-- [📰 Noticias y otras cosas interesantes &lpar;29 nov 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-11-29/)
 <!-- BLOGPOSTS:END -->
 
 ---
