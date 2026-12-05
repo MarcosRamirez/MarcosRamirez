@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Grafos: representación y recorridos BFS y DFS desde cero](https://blog.marcosramirez.info/grafos-bfs-y-dfs/)
 - [Estos son todos los impuestos que paga un autónomo en España](https://blog.marcosramirez.info/impuestos-autonomos-espana/)
 - [Recursión y árboles binarios de búsqueda &lpar;BST&rpar; explicados](https://blog.marcosramirez.info/recursion-y-arboles-bst/)
 - [Los bloqueos de LaLiga esta semana &lpar;23-29 noviembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-11-23/)
 - [Tu dinero en el banco ya no es tuyo: el banco solo te lo debe](https://blog.marcosramirez.info/deposito-bancario-dinero-propiedad-banco/)
-- [Heaps y colas de prioridad: el motor de Dijkstra y de A*](https://blog.marcosramirez.info/heaps-colas-de-prioridad/)
 <!-- BLOGPOSTS:END -->
 
 ---
