@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [¿Cuánto come un bebé en su primer año? Hice los números](https://blog.marcosramirez.info/cuanto-come-un-bebe/)
+- [Defensa del hogar sin licencia de armas: qué es legal en España](https://blog.marcosramirez.info/defensa-hogar-legal-espana/)
+- [📰 Noticias y otras cosas interesantes &lpar;6 dic 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-06/)
 - [Túnel carpiano: prevención, ratones verticales y trackballs](https://blog.marcosramirez.info/tunel-carpiano-prevencion/)
 - [Grafos: representación y recorridos BFS y DFS desde cero](https://blog.marcosramirez.info/grafos-bfs-y-dfs/)
-- [Estos son todos los impuestos que paga un autónomo en España](https://blog.marcosramirez.info/impuestos-autonomos-espana/)
-- [Recursión y árboles binarios de búsqueda &lpar;BST&rpar; explicados](https://blog.marcosramirez.info/recursion-y-arboles-bst/)
-- [Los bloqueos de LaLiga esta semana &lpar;23-29 noviembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-11-23/)
 <!-- BLOGPOSTS:END -->
 
 ---
