@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Deuda: la Herramienta Financiera que los Ricos Usan a su Favor](https://blog.marcosramirez.info/deuda-herramienta-ricos/)
+- [El algoritmo de Dijkstra: el camino más corto explicado](https://blog.marcosramirez.info/algoritmo-dijkstra-caminos-minimos/)
 - [Contraseñas de película: por qué no existen y cuánto tardan](https://blog.marcosramirez.info/contrasenas-peliculas-hackers-realidad/)
 - [El árbol de expansión mínima: Kruskal, Prim y Union-Find](https://blog.marcosramirez.info/arbol-de-expansion-minima/)
 - [¿Cuánto come un bebé en su primer año? Hice los números](https://blog.marcosramirez.info/cuanto-come-un-bebe/)
-- [Defensa del hogar sin licencia de armas: qué es legal en España](https://blog.marcosramirez.info/defensa-hogar-legal-espana/)
-- [📰 Noticias y otras cosas interesantes &lpar;6 dic 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-06/)
 <!-- BLOGPOSTS:END -->
 
 ---
