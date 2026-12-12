@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Iluminación y fatiga visual: salva tus ojos con la 20-20-20](https://blog.marcosramirez.info/iluminacion-fatiga-visual/)
+- [A* &lpar;A estrella&rpar;: el algoritmo de pathfinding de los juegos](https://blog.marcosramirez.info/busqueda-heuristica-a-estrella/)
 - [Deuda: la Herramienta Financiera que los Ricos Usan a su Favor](https://blog.marcosramirez.info/deuda-herramienta-ricos/)
 - [El algoritmo de Dijkstra: el camino más corto explicado](https://blog.marcosramirez.info/algoritmo-dijkstra-caminos-minimos/)
 - [Contraseñas de película: por qué no existen y cuánto tardan](https://blog.marcosramirez.info/contrasenas-peliculas-hackers-realidad/)
-- [El árbol de expansión mínima: Kruskal, Prim y Union-Find](https://blog.marcosramirez.info/arbol-de-expansion-minima/)
-- [¿Cuánto come un bebé en su primer año? Hice los números](https://blog.marcosramirez.info/cuanto-come-un-bebe/)
 <!-- BLOGPOSTS:END -->
 
 ---
