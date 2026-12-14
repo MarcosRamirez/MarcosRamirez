@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Los bloqueos de LaLiga esta semana &lpar;7-13 diciembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-12-07/)
+- [QAOP antes que WASD: así se jugaba antes de que existiera](https://blog.marcosramirez.info/qaop-antes-que-wasd/)
 - [AlertCops: la app para avisar a la Policía y Guardia Civil](https://blog.marcosramirez.info/alertcops-avisar-policia-guardia-civil/)
 - [Iluminación y fatiga visual: salva tus ojos con la 20-20-20](https://blog.marcosramirez.info/iluminacion-fatiga-visual/)
 - [A* &lpar;A estrella&rpar;: el algoritmo de pathfinding de los juegos](https://blog.marcosramirez.info/busqueda-heuristica-a-estrella/)
-- [Deuda: la Herramienta Financiera que los Ricos Usan a su Favor](https://blog.marcosramirez.info/deuda-herramienta-ricos/)
-- [El algoritmo de Dijkstra: el camino más corto explicado](https://blog.marcosramirez.info/algoritmo-dijkstra-caminos-minimos/)
 <!-- BLOGPOSTS:END -->
 
 ---
