@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [PS5 en PC: así de rápido avanza gracias al error de Sony](https://blog.marcosramirez.info/ps5-emulacion-sony-discos-fisicos/)
+- [Paradigmas: divide y vencerás, voraces &lpar;greedy&rpar; y backtracking](https://blog.marcosramirez.info/divide-venceras-y-backtracking/)
 - [Los bloqueos de LaLiga esta semana &lpar;7-13 diciembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-12-07/)
 - [QAOP antes que WASD: así se jugaba antes de que existiera](https://blog.marcosramirez.info/qaop-antes-que-wasd/)
 - [AlertCops: la app para avisar a la Policía y Guardia Civil](https://blog.marcosramirez.info/alertcops-avisar-policia-guardia-civil/)
-- [Iluminación y fatiga visual: salva tus ojos con la 20-20-20](https://blog.marcosramirez.info/iluminacion-fatiga-visual/)
-- [A* &lpar;A estrella&rpar;: el algoritmo de pathfinding de los juegos](https://blog.marcosramirez.info/busqueda-heuristica-a-estrella/)
 <!-- BLOGPOSTS:END -->
 
 ---
