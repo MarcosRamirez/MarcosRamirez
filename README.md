@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Diagramas de flujo: la herramienta para pensar antes de programar](https://blog.marcosramirez.info/diagramas-de-flujo-para-pensar/)
 - [Programación dinámica: memoización y tabulación sin miedo](https://blog.marcosramirez.info/programacion-dinamica-y-memoizacion/)
 - [PS5 en PC: así de rápido avanza gracias al error de Sony](https://blog.marcosramirez.info/ps5-emulacion-sony-discos-fisicos/)
 - [Paradigmas: divide y vencerás, voraces &lpar;greedy&rpar; y backtracking](https://blog.marcosramirez.info/divide-venceras-y-backtracking/)
 - [Los bloqueos de LaLiga esta semana &lpar;7-13 diciembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-12-07/)
-- [QAOP antes que WASD: así se jugaba antes de que existiera](https://blog.marcosramirez.info/qaop-antes-que-wasd/)
 <!-- BLOGPOSTS:END -->
 
 ---
