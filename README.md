@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Pausas y estiramientos: muévete en tu día de trabajo sentado](https://blog.marcosramirez.info/pausas-estiramientos-trabajo/)
 - [Algoritmos de cadenas: KMP, two pointers y sliding window](https://blog.marcosramirez.info/algoritmos-de-cadenas-kmp/)
 - [Diagramas de flujo: la herramienta para pensar antes de programar](https://blog.marcosramirez.info/diagramas-de-flujo-para-pensar/)
 - [Programación dinámica: memoización y tabulación sin miedo](https://blog.marcosramirez.info/programacion-dinamica-y-memoizacion/)
 - [PS5 en PC: así de rápido avanza gracias al error de Sony](https://blog.marcosramirez.info/ps5-emulacion-sony-discos-fisicos/)
-- [Paradigmas: divide y vencerás, voraces &lpar;greedy&rpar; y backtracking](https://blog.marcosramirez.info/divide-venceras-y-backtracking/)
 <!-- BLOGPOSTS:END -->
 
 ---
