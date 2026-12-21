@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [El cociente emocional no existe &lpar;al menos no como dicen&rpar;](https://blog.marcosramirez.info/inteligencia-emocional-no-existe/)
+- [📰 Noticias y otras cosas interesantes &lpar;20 dic 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-20/)
 - [Pausas y estiramientos: muévete en tu día de trabajo sentado](https://blog.marcosramirez.info/pausas-estiramientos-trabajo/)
 - [Algoritmos de cadenas: KMP, two pointers y sliding window](https://blog.marcosramirez.info/algoritmos-de-cadenas-kmp/)
 - [Diagramas de flujo: la herramienta para pensar antes de programar](https://blog.marcosramirez.info/diagramas-de-flujo-para-pensar/)
-- [Programación dinámica: memoización y tabulación sin miedo](https://blog.marcosramirez.info/programacion-dinamica-y-memoizacion/)
-- [PS5 en PC: así de rápido avanza gracias al error de Sony](https://blog.marcosramirez.info/ps5-emulacion-sony-discos-fisicos/)
 <!-- BLOGPOSTS:END -->
 
 ---
