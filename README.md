@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [/letter en Claude Code: la carta de Navidad y el uso doble](https://blog.marcosramirez.info/claude-code-letter/)
+- [Le llamaron loco por inventar el precio fijo en las tiendas](https://blog.marcosramirez.info/precio-fijo-historia-tiendas/)
+- [Los bloqueos de LaLiga esta semana &lpar;14-20 diciembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-12-14/)
 - [El cociente emocional no existe &lpar;al menos no como dicen&rpar;](https://blog.marcosramirez.info/inteligencia-emocional-no-existe/)
 - [📰 Noticias y otras cosas interesantes &lpar;20 dic 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-20/)
-- [Pausas y estiramientos: muévete en tu día de trabajo sentado](https://blog.marcosramirez.info/pausas-estiramientos-trabajo/)
-- [Algoritmos de cadenas: KMP, two pointers y sliding window](https://blog.marcosramirez.info/algoritmos-de-cadenas-kmp/)
-- [Diagramas de flujo: la herramienta para pensar antes de programar](https://blog.marcosramirez.info/diagramas-de-flujo-para-pensar/)
 <!-- BLOGPOSTS:END -->
 
 ---
