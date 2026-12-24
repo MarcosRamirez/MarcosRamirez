@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Opus 5.6, Sonnet 5.6 y lo demás del 21 de diciembre de 2026](https://blog.marcosramirez.info/claude-opus-sonnet-5-6/)
 - [Cómo Google Maps calcula tu ruta en apenas milisegundos](https://blog.marcosramirez.info/como-google-maps-calcula-rutas/)
 - [/letter en Claude Code: la carta de Navidad y el uso doble](https://blog.marcosramirez.info/claude-code-letter/)
 - [Le llamaron loco por inventar el precio fijo en las tiendas](https://blog.marcosramirez.info/precio-fijo-historia-tiendas/)
 - [Los bloqueos de LaLiga esta semana &lpar;14-20 diciembre 2026&rpar;](https://blog.marcosramirez.info/bloqueos-semana-2026-12-14/)
-- [El cociente emocional no existe &lpar;al menos no como dicen&rpar;](https://blog.marcosramirez.info/inteligencia-emocional-no-existe/)
 <!-- BLOGPOSTS:END -->
 
 ---
