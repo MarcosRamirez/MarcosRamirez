@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Cómo limpiar orina de gato del sofá y evitar que se repita](https://blog.marcosramirez.info/limpiar-orina-gato-sofa-enzimatico/)
 - [¿Te importa darme cambio? Por qué «sí» y «no» significan lo mismo](https://blog.marcosramirez.info/te-importa-respuesta-sin-sentido/)
 - [📰 Noticias y otras cosas interesantes &lpar;21-27 diciembre 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-27/)
 - [Ergonomía con portátil: el peor enemigo y cómo apañarlo bien](https://blog.marcosramirez.info/ergonomia-portatil-setup/)
 - [Cadenas de Markov: la extraña matemática que predice todo](https://blog.marcosramirez.info/cadenas-de-markov-prediccion/)
-- [Colores de los puertos USB: qué significan &lpar;y cuándo mienten&rpar;](https://blog.marcosramirez.info/colores-puertos-usb-significado/)
 <!-- BLOGPOSTS:END -->
 
 ---
