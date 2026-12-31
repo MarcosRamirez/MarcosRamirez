@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Fallo en el router HGU de Movistar y O2: qué debes comprobar](https://blog.marcosramirez.info/fallo-router-hgu-movistar-o2/)
+- [¿De verdad Vivaldi duerme a los bebés? Lo que dice la ciencia](https://blog.marcosramirez.info/vivaldi-invierno-duerme-bebes/)
 - [Consejos financieros que están diseñados para que pierdas dinero](https://blog.marcosramirez.info/consejos-financieros-disenados-para-perder-dinero/)
 - [Cómo limpiar orina de gato del sofá y evitar que se repita](https://blog.marcosramirez.info/limpiar-orina-gato-sofa-enzimatico/)
 - [¿Te importa darme cambio? Por qué «sí» y «no» significan lo mismo](https://blog.marcosramirez.info/te-importa-respuesta-sin-sentido/)
-- [📰 Noticias y otras cosas interesantes &lpar;21-27 diciembre 2026&rpar;](https://blog.marcosramirez.info/recopilacion-semanal-noticias-2026-12-27/)
-- [Ergonomía con portátil: el peor enemigo y cómo apañarlo bien](https://blog.marcosramirez.info/ergonomia-portatil-setup/)
 <!-- BLOGPOSTS:END -->
 
 ---
