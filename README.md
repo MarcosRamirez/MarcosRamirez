@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
+- [Blood: el lenguaje de OpenCode que quiere superar a Rust](https://blog.marcosramirez.info/blood-lenguaje-opencode-superar-rust/)
+- [Hex, el dictado por voz local de los creadores de OpenCode](https://blog.marcosramirez.info/hex-dictado-voz-local/)
+- [Trade Republic: cuenta conjunta, cuenta infantil y lo que ofrece](https://blog.marcosramirez.info/trade-republic-cuenta-conjunta-infantil/)
 - [Fallo en el router HGU de Movistar y O2: qué debes comprobar](https://blog.marcosramirez.info/fallo-router-hgu-movistar-o2/)
 - [¿De verdad Vivaldi duerme a los bebés? Lo que dice la ciencia](https://blog.marcosramirez.info/vivaldi-invierno-duerme-bebes/)
-- [Consejos financieros que están diseñados para que pierdas dinero](https://blog.marcosramirez.info/consejos-financieros-disenados-para-perder-dinero/)
-- [Cómo limpiar orina de gato del sofá y evitar que se repita](https://blog.marcosramirez.info/limpiar-orina-gato-sofa-enzimatico/)
-- [¿Te importa darme cambio? Por qué «sí» y «no» significan lo mismo](https://blog.marcosramirez.info/te-importa-respuesta-sin-sentido/)
 <!-- BLOGPOSTS:END -->
 
 ---
