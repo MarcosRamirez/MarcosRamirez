@@ -67,11 +67,11 @@
 ## 📝 Últimos artículos / Latest Blog Posts
 
 <!-- BLOGPOSTS:START -->
-- [Blood: el lenguaje de OpenCode que quiere superar a Rust](https://blog.marcosramirez.info/blood-lenguaje-opencode-superar-rust/)
-- [Hex, el dictado por voz local de los creadores de OpenCode](https://blog.marcosramirez.info/hex-dictado-voz-local/)
-- [Trade Republic: cuenta conjunta, cuenta infantil y lo que ofrece](https://blog.marcosramirez.info/trade-republic-cuenta-conjunta-infantil/)
-- [Fallo en el router HGU de Movistar y O2: qué debes comprobar](https://blog.marcosramirez.info/fallo-router-hgu-movistar-o2/)
-- [¿De verdad Vivaldi duerme a los bebés? Lo que dice la ciencia](https://blog.marcosramirez.info/vivaldi-invierno-duerme-bebes/)
+- [Core Updates de Google: qué cambia el SEO y por qué pierdes clics](https://blog.marcosramirez.info/google-core-updates-clics-seo/)
+- [TUR del gas en enero de 2027: sube un 11 % y la deuda sigue](https://blog.marcosramirez.info/tur-gas-enero-2027/)
+- [Qué esperar de mí en 2027 &lpar;y qué no&rpar;: blog, redes y servicios](https://blog.marcosramirez.info/que-esperar-de-mi-en-2027/)
+- [Junie Lite: el agente gratis de JetBrains para tareas aburridas](https://blog.marcosramirez.info/junie-lite-agente-gratis-jetbrains/)
+- [Cuota de autónomos en 2027: cuánto sube y a quién afecta](https://blog.marcosramirez.info/cuota-autonomos-2027/)
 <!-- BLOGPOSTS:END -->
 
 ---
